@@ -1,0 +1,18 @@
+lugar,operacion,n_retirados,mediana_dias,p25_dias,p75_dias,pct_7d,pct_30d,pais,estudio_url,periodo
+Barranquilla (Colombia),arriendo,379,27,13,27,1.58,96.57,Colombia,https://www.aptologia.com/estudios/tiempo-publicado-arriendo-barranquilla-colombia,diciembre de 2026
+Bello (Colombia),arriendo,241,27,17,35,6.22,55.6,Colombia,https://www.aptologia.com/estudios/tiempo-publicado-arriendo-bello-colombia,diciembre de 2026
+Bogotá (Colombia),arriendo,1262,25,11,35,10.7,53.88,Colombia,https://www.aptologia.com/estudios/tiempo-publicado-arriendo-bogota-colombia,diciembre de 2026
+Bucaramanga (Colombia),arriendo,224,6,6,11,65.63,88.39,Colombia,https://www.aptologia.com/estudios/tiempo-publicado-arriendo-bucaramanga-colombia,diciembre de 2026
+Cali (Colombia),arriendo,888,28,27,33,1.46,68.58,Colombia,https://www.aptologia.com/estudios/tiempo-publicado-arriendo-cali-colombia,diciembre de 2026
+Chía (Colombia),arriendo,127,9,9,9,6.3,86.61,Colombia,https://www.aptologia.com/estudios/tiempo-publicado-arriendo-chia-colombia,diciembre de 2026
+Colombia,arriendo,5612,25,13,35,10.83,67.75,Colombia,https://www.aptologia.com/estudios/tiempo-publicado-arriendo-colombia,diciembre de 2026
+Envigado (Colombia),arriendo,361,17,13,25,6.93,79.5,Colombia,https://www.aptologia.com/estudios/tiempo-publicado-arriendo-envigado-colombia,diciembre de 2026
+Floridablanca (Colombia),arriendo,73,6,6,13,64.38,95.89,Colombia,https://www.aptologia.com/estudios/tiempo-publicado-arriendo-floridablanca-colombia,diciembre de 2026
+Itagüí (Colombia),arriendo,238,13,13,25,0.84,82.35,Colombia,https://www.aptologia.com/estudios/tiempo-publicado-arriendo-itagui-colombia,diciembre de 2026
+Manizales (Colombia),arriendo,98,35,35,35,3.06,19.39,Colombia,https://www.aptologia.com/estudios/tiempo-publicado-arriendo-manizales-colombia,diciembre de 2026
+Medellín (Colombia),arriendo,934,27,13,35,4.28,56.0,Colombia,https://www.aptologia.com/estudios/tiempo-publicado-arriendo-medellin-colombia,diciembre de 2026
+Pereira (Colombia),arriendo,136,35,26,35,10.29,28.68,Colombia,https://www.aptologia.com/estudios/tiempo-publicado-arriendo-pereira-colombia,diciembre de 2026
+Piedecuesta (Colombia),arriendo,85,6,6,6,96.47,98.82,Colombia,https://www.aptologia.com/estudios/tiempo-publicado-arriendo-piedecuesta-colombia,diciembre de 2026
+Rionegro (Colombia),arriendo,157,9,8,9,2.55,92.99,Colombia,https://www.aptologia.com/estudios/tiempo-publicado-arriendo-rionegro-colombia,diciembre de 2026
+Sabaneta (Colombia),arriendo,256,15,13,27,3.91,85.55,Colombia,https://www.aptologia.com/estudios/tiempo-publicado-arriendo-sabaneta-colombia,diciembre de 2026
+Soacha (Colombia),arriendo,53,8,4,11,43.4,88.68,Colombia,https://www.aptologia.com/estudios/tiempo-publicado-arriendo-soacha-colombia,diciembre de 2026
